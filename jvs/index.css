@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  background: blue;
+  color: white;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 0;
+  margin-left: 10px;
+}
+
+.container {
+  background: black;
+  height: 100px;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  margin: 10px 0;
+}
+
+button {
+  color: white;
+  background: blue;
+  border: 1px solid white;
+  padding: 10px;
+}
